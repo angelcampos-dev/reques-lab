@@ -1,0 +1,3 @@
+Solucion de primer problema que es el dies % de 1300
+Para eso se multiplica 1300 * 0.10
+el resultado es: 130
